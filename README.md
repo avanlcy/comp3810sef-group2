@@ -9,6 +9,9 @@ Group Members:
 ```
 > Currently Serving on https://comp3810sef.avanlcy.hk
 
+> [!IMPORTANT]
+> Remember to set your environment variable, MONGO_URL to the MongoDB driver
+
 ## User flow
 1. Login via with predefined credential `Username: user1` `Password: user1password` and hit submit **(READ)**.
 2. After entering the dashboard, click ***Update Username*** button and change username and hit `update` **(Update)**.
